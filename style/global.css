@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+:root{
+
+    --red:#E3646E;
+    --purple:#BB72E9;
+    --blue:#3996DB;
+    --green::#82BC4F;
+    --yellow:#EABD5F;
+
+
+    --gray-100:#E2E4E9;
+    --gray-200:#C0C4CE;
+    --gray-300:#878EA1;
+    --gray-400:#292C34;
+    --gray-500:#16181D;
+    --gray-600:#0D0E11;
+
+
+    --font-familly1: "Asap", sans-serif;
+    --title-lg: 700 56px/120% var(--font-familly1);
+    --title-md: 700 24px/120% var(--font-familly1);
+    --title-sm: 700 16px/120% var(--font-familly1);
+
+    --font-familly2: "Inconsolata", monospace;
+    --subtitle: 300 20px/120% var(--font-familly2);
+
+
+    --font-familly3: "Maven Pro", sans-serif;
+    --text-md: 400 16px/140% var(--font-familly3);
+    --text-sm: 400 14px/140% var(--font-familly3);
+
+}
+
+
+body {
+    background-image: url(../imagens/Background_Intro.png);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;               
+    justify-content: center;     
+    align-items: center;  
+       
+  
+  
+}
+
