@@ -51,3 +51,29 @@ h2{
     font: var(--text-sm);
     margin-bottom: 80px;
 }
+
+.container-bloco {
+    display: flex;
+    gap: 16px;
+    width: 122px;
+    height: 40px;
+    padding: 8px 16px;
+    justify-content: center;
+    align-items: space-between;
+}
+
+.bloco{
+    display: flex;
+    background-color: var(--gray-400);
+    color: var(--gray-200);
+    font: var(--text-md);
+    border-radius: 999px;
+    gap: 8px;  
+    padding: 8px 16px;
+}
+
+.container-bloco img {
+    width: 24px;
+    height: 24px;
+    /* Nao sei em que classe colocar, se eh na container-bloco ou bloco, ambas dao certo */
+}
