@@ -1,3 +1,15 @@
+.container-hero {
+    background-image: url(../imagens/Background_Intro.png);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;             
+    justify-content: center;     
+    align-items: center;  
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
 
 .perfil {
     position: relative;   /* necessário para posicionar o símbolo dentro */
@@ -9,12 +21,7 @@
     margin-bottom: 56px;
 }
 
-.container {
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;  /* isso alinha a imagem + texto */
-}
+
 
 
 .perfil img {
@@ -76,4 +83,9 @@ h2{
     width: 24px;
     height: 24px;
     /* Nao sei em que classe colocar, se eh na container-bloco ou bloco, ambas dao certo */
+}
+
+.icone-rolagem {
+    margin:94px 50%;
+
 }
