@@ -35,4 +35,13 @@
 
 }
 
+body{
+    background-color: var(--gray-500);
+}
+.icone-rolagem {
+    margin-bottom: 144px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 
+}

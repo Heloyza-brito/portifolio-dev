@@ -42,7 +42,7 @@ p {
     padding-bottom: 8px;
 }
 
-strong {
+.titulo-red {
     color:var(--red);
     font: var(--subtitle);
 }
@@ -85,7 +85,3 @@ h2{
     /* Nao sei em que classe colocar, se eh na container-bloco ou bloco, ambas dao certo */
 }
 
-.icone-rolagem {
-    margin:94px 50%;
-
-}
