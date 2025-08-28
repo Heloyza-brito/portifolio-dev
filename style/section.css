@@ -22,7 +22,9 @@
 }
 
 
-
+.titulo-strong {
+    text-align: center; 
+}
 
 .perfil img {
   width: 100%;
