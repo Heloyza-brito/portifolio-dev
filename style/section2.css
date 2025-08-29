@@ -1,0 +1,39 @@
+.servicos {
+  padding: 88px 0px 120px 0px;
+  background: var(--gray-600); 
+}
+
+
+.caixas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  max-width: 900px;
+  margin: 56px auto;
+
+}
+
+.caixa {
+  background: var(--gray-600);
+  border: 1px solid var(--gray-500);
+  border-radius: 12px;
+  padding: 20px 20px;
+}
+
+
+.caixa .icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.caixa h3 {
+  font: var(--title-sm);
+  margin-bottom: 8px;
+  color: var(--gray-100);
+}
+
+.caixa p {
+  font: var(--text-sm);
+  color: var(--gray-200);
+}
